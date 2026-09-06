@@ -77,7 +77,7 @@ Detail-oriented and analytical **Software Quality Assurance (SQA) Engineer** wit
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="mailto:mehruiftikhar22@gmail.com">
+  <a href="mailto:mehreeniftikharofficial@gmail.com">
     <img src="https://img.shields.io/badge/Email-mehruiftikhar22%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://linkedin.com/in/mehreen-iftikhar-2225f" target="_blank">
